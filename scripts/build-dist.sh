@@ -47,4 +47,4 @@ rm -f dist/"$NOMBRE".zip dist/"$NOMBRE".skill
 cp dist/"$NOMBRE".zip dist/"$NOMBRE".skill
 
 echo "✅ dist/ regenerado:"
-unzip -l dist/"$NOMBRE".zip | tail -n +4 | head -n -2 | awk '{print "   " $4}'
+unzip -Z1 dist/"$NOMBRE".zip | sed 's/^/   /'
