@@ -282,6 +282,7 @@ estructura de [Agent Plugins 1.0.0](https://agent-plugins.org/specification).
 - **[docs/guia-web-github.md](docs/guia-web-github.md)** — guía paso a paso desde el navegador (comprobación automática, Pull Request, protección de rama).
 - **[AGENTS.md](AGENTS.md)** — reglas para quien modifique este repositorio, personas o agentes.
 - **[CHANGELOG.md](CHANGELOG.md)** — historial de versiones.
+- **[SECURITY.md](SECURITY.md)** — cómo comunicar una vulnerabilidad.
 - **[docs/](docs/)** — guía profesional en PDF (si está disponible).
 
 ## Limitaciones conocidas

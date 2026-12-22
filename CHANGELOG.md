@@ -5,6 +5,11 @@ Todos los cambios relevantes del skill `seudonimizador-clinico-juridico` se docu
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y la numeración aplica [Semantic Versioning](https://semver.org/lang/es/) en su lectura adaptada para skills (mayor = ruptura de comportamiento, menor = ampliación o refuerzo de reglas, parche = correcciones puntuales).
 
 
+## [Sin publicar] — Política de seguridad
+
+- Añadido `SECURITY.md`: cómo comunicar una vulnerabilidad de forma privada y sin adjuntar casos reales.
+- Cambio preparado con asistencia de IA (Claude Code, Anthropic); pendiente de revisión humana.
+
 ## [Sin publicar] — Apache 2.0
 
 - Sustituida CC BY 4.0 por Apache-2.0 para el material original de esta revisión, a petición del titular; conservados los permisos de las versiones anteriores y los PDF históricos.
